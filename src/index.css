@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global base styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply font-body text-fizz-dark bg-white;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  @apply font-display;
+}
+
+/* Reusable "bubble" decoration used across sections as the brand's signature motif */
+.bubble {
+  @apply absolute rounded-full bg-white/40 backdrop-blur-sm pointer-events-none;
+}
