@@ -70,7 +70,7 @@ const Hero = () => {
         <div className="relative flex justify-center">
           <div className="absolute h-72 w-72 sm:h-96 sm:w-96 bg-white/50 rounded-full blur-2xl" />
           <img
-            src="https://picsum.photos/seed/fizzup-hero-can/560/720"
+            src="https://static.vecteezy.com/system/resources/thumbnails/001/739/151/small/refreshing-cocktails-by-the-ocean-free-photo.jpg"
             alt="FizzUp soft drink can"
             className="relative w-56 sm:w-72 md:w-80 rounded-[2.5rem] shadow-2xl rotate-3 hover:rotate-0 hover:scale-105 transition-transform duration-500"
           />
